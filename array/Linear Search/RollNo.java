@@ -1,0 +1,18 @@
+import java.util.*;
+public class RollNo{
+    public static void main(String args[]){
+   Scanner sc = new Scanner (System.in);
+   int [] rollno = new int [3];
+      for (int i = 0; i < rollno.length; i++){
+        System.out.println("Enter the roll num");
+        rollno[i] = sc.nextInt();
+      }
+      for(int i = 0; i < rollno.length; i++){
+        int target = sc.nextInt();
+        if(rollno[i] == target){
+            System.out.println("The target is found" + target);
+        }
+      }
+      sc.close();
+    } 
+}
