@@ -1,7 +1,7 @@
 public class PrefixAlgo {
     public static void main(String[] args) {
 
-        int arr[] = {1, -2, 6, -1, 3};
+        int arr[] = { 1, -2, 6, -1, 3 };
 
         int currsum = 0;
         int maxsum = Integer.MIN_VALUE;

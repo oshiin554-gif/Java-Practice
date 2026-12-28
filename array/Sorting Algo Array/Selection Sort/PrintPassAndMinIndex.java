@@ -1,6 +1,6 @@
 public class PrintPassAndMinIndex {
     public static void Printing(int[] num) {
-        
+
         // creating variable for num.length
         int n = num.length;
 

@@ -1,19 +1,32 @@
-public class FindNumber{
-    public static void main(String args[]){
-        int num[] = { 10, 30, 55, 70, 80};
+public class FindNumber {
+    public static void main(String args[]) {
+        int num[] = { 10, 30, 55, 70, 80 };
+
         int target = 100;
-        boolean  found = false;
-        for( int i = 0; i < num.length; i++){
-           if( num[i] == target){
-            found = true;
-            break;
-           }
+
+        // Assume the target is not found initially
+        boolean found = false;
+
+        // Traverse the array to check each element
+        for (int i = 0; i < num.length; i++) {
+
+            // Check if the current element matches the target
+            if (num[i] == target) {
+
+                // Set found to true if the target is present
+                found = true;
+
+                // Stop the loop once the target is found
+                break;
+            }
         }
-        if(found){
+        // Print the message if the target is found
+        if (found) {
             System.out.println("The target is found" + target);
-        }
-        else{
-           System.out.println("The target is not in the list.");
+        } else {
+
+            // Print the message if the target is not found
+            System.out.println("The target is not in the list.");
         }
     }
 }
